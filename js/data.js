@@ -2,7 +2,7 @@
  * Project: Mentor Space
  * Description: Contains structured mentor personality data, dialog prompts, and preset responses for interaction.
  * Author: Dominique Thomas (github.com/dominique-thomas)
- * License: Shared publicly for demonstration purposes only. Reuse or redistribution not permitted without permission.
+ * Usage: Publicly accessible for demonstration and educational reference. Viewing is permitted; reuse, modification, or redistribution requires prior written permission.
  */
 const mentorName = "Jordan";
 const firstNamePlaceholder = "firstNamePlaceholder";

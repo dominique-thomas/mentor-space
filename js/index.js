@@ -2,7 +2,7 @@
  * Project: Mentor Space
  * Description: Core logic for handling conversation flow, quiz routing, and fallback logic for AI-based feedback.
  * Author: Dominique Thomas (github.com/dominique-thomas)
- * License: Shared publicly for demonstration purposes only. Reuse or redistribution not permitted without permission.
+ * Usage: Publicly accessible for demonstration and educational reference. Viewing is permitted; reuse, modification, or redistribution requires prior written permission.
  */
 //----------------------------------
 //  Global Variables
